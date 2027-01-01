@@ -1,0 +1,9 @@
+1-wave Premium: all your music in one app, without ads and without an account, by Aakash Sharma.
+
+Android, Android TV, Windows and Linux, with lossless files, USB DAC output and downloads.
+
+Free and open source under GPL-3.0. No ads, no tracking, no account required.
+
+Developer: Aakash Sharma
+GitHub: https://github.com/xskysharma
+Twitter / X: https://x.com/xskysharma
